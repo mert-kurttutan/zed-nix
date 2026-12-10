@@ -18,15 +18,15 @@
 }:
 
 let
-  version = "1.31.0";
+  version = "1.32.0";
   sources = {
     aarch64-linux = {
       asset = "zed-linux-aarch64.tar.zst";
-      hash = "sha256-aUu13MZ5E++nR8mTbp23CjVz0XKAUKOcvEQAVvBu1rs=";
+      hash = "sha256-0Tneu0o9iUjGhG2jmR92L2pkN9KOr5cMNDR8R/RmX7o=";
     };
     x86_64-linux = {
       asset = "zed-linux-x86_64.tar.zst";
-      hash = "sha256-7phFPz5aC+cANv/13gk8FijzIHpaWNu3E+LOs7sS1N8=";
+      hash = "sha256-97nCZsXEUYBE7cXSsxOUv/IYSjQKzishhOPctWkp28Y=";
     };
   };
   source = sources.${stdenv.hostPlatform.system} or (throw "Unsupported system: ${stdenv.hostPlatform.system}");
